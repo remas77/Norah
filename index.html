@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--عشان تخلي التصميم للجوال والكمبيوتر-->    
+  <title>صفحتي الشخصية</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #333131, #71716d);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+       gap: 20px;
+    }
+    /* نص اللمعان */
+    .shine-text {
+      font-size: 28px;
+      font-weight: bold;
+      background: linear-gradient(90deg, #fff, #100e0e, #ece4ec);
+      background-size: 200% auto;
+     -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+   
+      animation: shine 2s linear infinite;
+    }
+    @keyframes shine {
+      to {
+        background-position: 55% center;
+      }
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 20px;
+      border-radius: 16px;
+      text-align: center;
+      max-width: 350px;
+      width: 100%;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    }
+    img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #000000;
+    }
+    h1 {
+      
+      margin: 10px 0 5px;
+       color:rgb(0, 0, 0)
+       
+    }
+    p {
+      margin: 4px 0;
+      color:#c2c2c2;
+    }
+    .links a {
+      display: block;
+      background: #282426;
+      color: #c2c2c2;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .links a:hover {
+      background: #d2d2d297;
+    }
+    
+  </style>
+</head>
+<body>
+  <div style="text-align:center; margin-bottom: 10px;">
+    <h2 class="shine-text"> مرحبا بكم    ✨</h2>
+  </div>
+  <div class="card">
+    <img src="n.jbg.jpg" alt="صورة شخصية">
+    <h1> نوره الحربي</h1>
+    <p>العمر: 23 سنة</p>
+    <p>التخصص: نظم المعلومات الإدارية </p>
+    <div class="links">
+      <a href="mailto:i.norahalharbi@gmail.com">📧 الإيميل</a>
+      <a href="tel:+966503914668">📱 الجوال</a>
+      <a href="https://wa.me/966503914668" target="_blank">💬 واتساب</a>
+      <a href="NourahCV.pdf" target="_blank" class="btn">عرض السيرة الذاتية</a>
+
+    </div>
+  </div>
+
+</body>
+</html>
